@@ -548,6 +548,7 @@
     </div>
     <ol>
       <li><a href="#overview">アプリの概要</a></li>
+      <li><a href="#install">インストール(ダブルクリックで開く)</a></li>
       <li><a href="#request-send">見積依頼(業者への依頼)</a></li>
       <li><a href="#screen">画面の見方</a></li>
       <li><a href="#workflow">基本操作の流れ</a></li>
@@ -571,7 +572,7 @@
 
     <section id="overview">
       <h2><span class="num">01</span>アプリの概要</h2>
-      <p class="lede">このアプリはブラウザだけで動作します。業者(協力会社)が「雄電社指定見積書」で作成・保存した見積書データ(拡張子 .yquo。以前の .json も可)を社内の担当者が開き、工事情報の確認・修正、確認印の押印、印刷、保存、PDF送付を行うために使います。サーバーへの送信は行われず、すべての処理は開いているブラウザ内で完結します。</p>
+      <p class="lede">このアプリはブラウザだけで動作します。業者(協力会社)が「雄電社指定見積書」で作成・保存した見積書データ(拡張子 .yquo。以前の .json も可)を社内の担当者が開き、工事情報の確認・修正、確認印の押印、印刷、保存、PDF送付を行うために使います。サーバーへの送信は行われず、すべての処理は開いているブラウザ内で完結します。<strong>インストールしておくと、業者から届いた <code>.yquo</code> をダブルクリックで開けます</strong>(<a href="#install">02章</a>)。</p>
       <div class="note">
         <strong>用途のポイント</strong> — 業者側で入力した「業者(自社)情報」「明細内容」「添付ファイル」は内容の正しさを保証するため、社員側では<strong>編集できません(閲覧のみ)</strong>。社員が修正できるのは「工事情報」「業者見積日」と「担当者確認印」だけです。
       </div>
@@ -580,8 +581,57 @@
       </div>
     </section>
 
+    <section id="install">
+      <h2><span class="num">02</span>インストール(ダブルクリックで開けるようにする)</h2>
+      <p class="lede">社員用アプリをパソコンに<strong>インストール</strong>しておくと、業者から届いた見積書データ(<code>.yquo</code>)を<strong>ダブルクリックするだけ</strong>で社員用アプリが開き、内容が表示されます。インストールは<strong>最初に1回だけ</strong>行います(パソコンごと・ブラウザごと)。</p>
+
+      <div class="note caution">
+        <strong>必ずインターネットのアドレスから開いてインストールしてください。</strong> アドレス欄が <code>https://shar19-ops.github.io/quotation-staff-app/</code> で始まっていることを確認します。パソコンに保存したHTMLファイルを開いた場合(アドレス欄が「ファイル　C:/…」)は、「このサイトをアプリとしてインストール」が灰色になり、インストールできません。
+      </div>
+
+      <div class="flow">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div class="flow-body">
+            <h3>Microsoft Edge で社員用アプリを開く</h3>
+            <p>Edge のアドレス欄に <code>https://shar19-ops.github.io/quotation-staff-app/</code> を入力して開きます。</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div class="flow-body">
+            <h3>「このサイトをアプリとしてインストール」を選ぶ</h3>
+            <p>右上の<span class="op">「…」</span>(設定など)→<span class="op">「アプリ」</span>→<span class="op">「このサイトをアプリとしてインストール」</span>を選びます。アドレス欄の右に<span class="op">「アプリを利用できます」</span>のボタンが出ているときは、そこからでもインストールできます。</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div class="flow-body">
+            <h3>「インストール」を押す</h3>
+            <p>確認の画面で<span class="op">「インストール」</span>を押します。社員用アプリが専用のウィンドウで開き、スタートメニューにも「社員用見積書アプリ(雄電社様式)」が入ります。次からはスタートメニュー(またはタスクバーにピン留め)から起動できます。</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">4</div>
+          <div class="flow-body">
+            <h3>.yquo をダブルクリックして開く</h3>
+            <p>メールに添付された(またはパソコンに保存した) <code>.yquo</code> のファイルをダブルクリックすると、社員用アプリが開いて内容が表示されます。<strong>最初の1回だけ</strong>、ファイルを開いてよいかの確認が出るので、許可してください。</p>
+          </div>
+        </div>
+      </div>
+
+      <ul class="kbd-list">
+        <li><strong>Google Chrome の場合</strong>: 右上の<span class="op">「︙」</span>→<span class="op">「キャスト、保存、共有」</span>→<span class="op">「ページをアプリとしてインストール」</span>(またはアドレス欄の右のインストールのボタン)。画面の言葉はブラウザの版によって少し違います。</li>
+        <li>ダブルクリックで開けるのは <code>.yquo</code> だけです。以前の業者用アプリ(v3 まで)で作られた <code>.json</code> は、<span class="op">「ファイルを開く」</span>か画面へのドラッグ＆ドロップで開いてください。</li>
+        <li>社員用アプリをすでに開いているときは、今の画面にファイルが開きます(入力中の内容が置き換わるので、開く前に確認が出ます)。</li>
+        <li>インストールしたあとも、アプリは自動で最新の版になります(入れ直しは不要)。ただし、<strong>社員用アプリのアドレスが変わったときは、インストールし直し</strong>が必要です(そのときはお知らせします)。</li>
+        <li>インストールできないときは、会社のパソコンの設定で止められている可能性があります。インストールしなくても、ブラウザで開いて<span class="op">「ファイルを開く」</span>かドラッグ＆ドロップで使えます。</li>
+        <li>削除するときは、社員用アプリのウィンドウの右上の<span class="op">「…」</span>から<span class="op">「アンインストール」</span>を選びます(Windows の「設定」→「アプリ」からも削除できます)。</li>
+      </ul>
+    </section>
+
     <section id="request-send">
-      <h2><span class="num">02</span>見積依頼(業者への見積作成依頼)</h2>
+      <h2><span class="num">03</span>見積依頼(業者への見積作成依頼)</h2>
       <p class="lede">業者へ見積を依頼するときは、<strong>Y-Format(社内書式アプリ)で「本-購買-A0004 見積依頼書／注文書付属書」を作成</strong>し、保存した<strong>JSONファイルを添付して、業者へ見積作成依頼メールを送付</strong>します。</p>
 
       <div class="flow">
@@ -617,7 +667,7 @@
     </section>
 
     <section id="screen">
-      <h2><span class="num">03</span>画面の見方</h2>
+      <h2><span class="num">04</span>画面の見方</h2>
       <p class="lede">画面はツールバーと入力欄で構成されています。各欄には「閲覧のみ」「修正可」のバッジが付いています。</p>
 
       <div class="mockup">
@@ -661,7 +711,7 @@
     </section>
 
     <section id="workflow">
-      <h2><span class="num">04</span>基本操作の流れ</h2>
+      <h2><span class="num">05</span>基本操作の流れ</h2>
       <p class="lede">見積データを受け取ってから印刷・送付するまでの標準的な手順です。</p>
 
       <div class="flow">
@@ -676,7 +726,7 @@
           <div class="flow-num">2</div>
           <div class="flow-body">
             <h3>工事情報・業者見積日を確認・修正する</h3>
-            <p>事業所、工番、工事名、施工場所、工期、業者見積日を確認し、必要に応じて修正します。業者見積日が見積提出期限(空欄なら工期(開始))を過ぎていると警告が出ます(05章)。</p>
+            <p>事業所、工番、工事名、施工場所、工期、業者見積日を確認し、必要に応じて修正します。業者見積日が見積提出期限(空欄なら工期(開始))を過ぎていると警告が出ます(06章)。</p>
           </div>
         </div>
         <div class="flow-step">
@@ -711,7 +761,7 @@
     </section>
 
     <section id="fields">
-      <h2><span class="num">05</span>編集できる項目・できない項目</h2>
+      <h2><span class="num">06</span>編集できる項目・できない項目</h2>
       <p class="lede">社員側で修正できるのは「工事情報」「業者見積日」と「担当者確認印」です。それ以外は業者側の入力内容をそのまま尊重するため、閲覧のみとなっています。</p>
 
       <div class="table-wrap">
@@ -754,7 +804,7 @@
     </section>
 
     <section id="request">
-      <h2><span class="num">06</span>見積依頼書の確認</h2>
+      <h2><span class="num">07</span>見積依頼書の確認</h2>
       <p class="lede">業者が見積書に「見積依頼書／注文書付属書」(本-購買-A0004)を取り込んでいる場合は、工事情報の上に「見積依頼書あり」と表示されます。</p>
       <ul class="kbd-list">
         <li><span class="op">「見積依頼書を表示・印刷」</span>で、見積依頼書(表面・裏面の約款)を確認できます。表示のみで、内容は変更できません。</li>
@@ -764,7 +814,7 @@
     </section>
 
     <section id="stamp">
-      <h2><span class="num">07</span>担当者確認印について</h2>
+      <h2><span class="num">08</span>担当者確認印について</h2>
       <p class="lede">「担当者確認印(社内)」欄に苗字を入力すると、見積書に丸型のデート印(確認印)が自動で押されます(A4縦では注記の下の社内確認欄の右端)。役職によって表示のされ方と色が変わります。</p>
 
       <div class="stamp-card">
@@ -801,7 +851,7 @@
     </section>
 
     <section id="print">
-      <h2><span class="num">08</span>印刷・PDF保存</h2>
+      <h2><span class="num">09</span>印刷・PDF保存</h2>
       <p class="lede">印刷の方法は2つあります。</p>
       <ul class="kbd-list">
         <li><span class="op">「印刷」</span>: プレビューを開かずに、そのまま印刷画面を開きます。</li>
@@ -815,7 +865,7 @@
     </section>
 
     <section id="save">
-      <h2><span class="num">09</span>保存</h2>
+      <h2><span class="num">10</span>保存</h2>
       <p class="lede"><span class="op">「保存」</span>を押すと、修正した工事情報・業者見積日を含む見積書データを、見積書データ(.yquo)として保存します。</p>
       <ul class="kbd-list">
         <li>ファイル名は<strong>「工番_工事名(頭6文字)_業者名_業者見積日.yquo」</strong>です(例: <code>A12B34567890_〇〇ビル新築_株式会社サンプル電工_20261117.yquo</code>)。工事名・業者名の空白は詰め、ファイル名に使えない記号は除きます。</li>
@@ -826,7 +876,7 @@
     </section>
 
     <section id="mail">
-      <h2><span class="num">10</span>上長へデータで送付する(メール送信)</h2>
+      <h2><span class="num">11</span>上長へデータで送付する(メール送信)</h2>
       <p class="lede">ツールバーの<span class="op">「📧 メール送信」</span>は、印刷プレビュー表示 → PDF保存 → メールソフト起動、までを補助する機能です。ブラウザの仕様上、PDFの自動添付はできないため、最後の添付だけは手動で行う必要があります。</p>
 
       <div class="flow">
@@ -854,7 +904,7 @@
     </section>
 
     <section id="attachments">
-      <h2><span class="num">11</span>添付ファイルの確認</h2>
+      <h2><span class="num">12</span>添付ファイルの確認</h2>
       <p class="lede">業者が添付した別紙(画像・PDF)は「添付ファイル(別紙)」欄の一覧に表示されます。各行の<span class="op">「表示」</span>ボタンを押すと、ダウンロードせずに画面上でそのまま内容を確認できます。</p>
       <ul class="kbd-list">
         <li>添付ファイルは<strong>閲覧、印刷のみ</strong>で、削除はできません。追加もできません。</li>
@@ -864,7 +914,7 @@
     </section>
 
     <section id="faq">
-      <h2><span class="num">12</span>注意事項・Q&amp;A</h2>
+      <h2><span class="num">13</span>注意事項・Q&amp;A</h2>
       <dl class="faq">
         <dt>読み込めるファイルの種類は?</dt>
         <dd>業者用アプリ(雄電社指定見積書)で保存した見積書データ、またはこのアプリの「保存」で保存したデータ(拡張子 <code>.yquo</code>。以前の <code>.json</code> も可)です。PDFや画像ファイルは「ファイルを開く」では読み込めません。</dd>
