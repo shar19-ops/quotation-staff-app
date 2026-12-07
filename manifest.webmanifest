@@ -1,0 +1,42 @@
+{
+  "id": "./%E8%A6%8B%E7%A9%8D%E6%9B%B8%E3%80%90%E7%A4%BE%E5%93%A1%E7%94%A8%E3%80%91.html",
+  "name": "社員用見積書アプリ(雄電社様式)",
+  "short_name": "社員用見積書",
+  "description": "業者から届いた雄電社指定見積書(.yquo)を開いて確認・確認印・印刷するアプリ",
+  "lang": "ja",
+  "start_url": "./%E8%A6%8B%E7%A9%8D%E6%9B%B8%E3%80%90%E7%A4%BE%E5%93%A1%E7%94%A8%E3%80%91.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./%E8%A6%8B%E7%A9%8D%E6%9B%B8%E3%80%90%E7%A4%BE%E5%93%A1%E7%94%A8%E3%80%91.html",
+      "accept": {
+        "application/x-yudensha-quotation": [
+          ".yquo"
+        ]
+      },
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    }
+  ]
+}
